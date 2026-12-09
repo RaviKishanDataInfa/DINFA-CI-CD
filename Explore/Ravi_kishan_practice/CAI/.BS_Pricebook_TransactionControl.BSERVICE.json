@@ -1,0 +1,59 @@
+{
+  "objectInfo" : {
+    "schemaVersion" : null,
+    "idmcRelease" : null,
+    "productRelease" : null,
+    "id" : "9OsYL3WsTSZhH6QMY93Qcc",
+    "name" : "BS_Pricebook_TransactionControl",
+    "type" : "BSERVICE",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "010TKM2700000000003J"
+      },
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      }, {
+        "name" : "010TKM280000000000CO",
+        "value" : "9OsYL3WsTSZhH6QMY93Qcc@PriceBook_Kramer_TCOperation"
+      } ],
+      "additionalInfo" : {
+        "description" : "Transactional control complex cdi usecase",
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "zip",
+  "updateTime" : "2026-12-09T14:08:33.257Z",
+  "objectRefs" : [ {
+    "schemaVersion" : null,
+    "idmcRelease" : null,
+    "productRelease" : null,
+    "id" : "8b8pn1vhWKhfPinczj2I6Z",
+    "name" : "TransactionControl_Pricebook_testing",
+    "type" : "Connection",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "010TKM0B0000000000NY"
+      },
+      "contextAttributes" : null,
+      "additionalInfo" : {
+        "description" : "Complex cdi use case",
+        "contentType" : "JSON",
+        "documentState" : "COMPLETE"
+      }
+    },
+    "path" : "/SYS"
+  } ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}
